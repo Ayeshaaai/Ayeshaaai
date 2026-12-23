@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Ayesha! 👋
 
-<!--
-**Ayeshaaai/Ayeshaaai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Computer Science Student
 
-Here are some ideas to get you started:
+🔐 Aspiring Cybersecurity Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently learning Python, Networking, and Ethical Hacking.
+
+🌱 Exploring cybersecurity and building my first projects.
+
+### Technologies I'm Learning
+- Python
+- Git & GitHub
+- Linux
+- Computer Networking
+
+### My Goals
+- Build practical cybersecurity projects.
+- Improve my programming skills.
+- Explore ethical hacking and penetration testing.
+
+Thanks for visiting my profile! 😊
